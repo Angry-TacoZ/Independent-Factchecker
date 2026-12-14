@@ -1,0 +1,34 @@
+# Independent fact-checking service
+
+**Phase 1 · Documentation only · Working title**
+
+The proposed service will help people examine claims and arguments in public discussions. Someone reading a post on X could eventually mention the service to ask what happened, what the evidence supports, or whether an argument follows from its premises. A subscriber could purchase more research capacity. Payment can never buy a favorable answer.
+
+There is no running bot, integration, evaluation suite or deployment. No model, stack, hosting service, payment provider or final name has been selected. Implementation requires separate approval.
+
+## What a useful answer looks like
+
+Consider a fictional reply to a boycott call. “I just renewed for another year. Nobody tells me what to buy.”
+
+- **Explicit meaning** — The author reports renewing and objects to pressure. The post alone cannot verify the purchase.
+- **Implication** — In this context, announcing the renewal can reasonably read as defiance. The wording alone cannot establish a position on every issue behind the boycott.
+- **Independent judgment** — A reader has grounds to perceive defiance. A claim that the author deliberately sought clicks would need further evidence. Apply the same scrutiny to the reader's wording.
+- **Evidence** — A real response would cite the post and relevant surrounding exchange. Any external factual claim needs its own support.
+
+Every accepted request should get a response. If verification breaks, a deterministic fallback must explain what failed without inventing an answer. A completed investigation can legitimately find the evidence inconclusive.
+
+## Where to start
+
+| Document | Purpose |
+| --- | --- |
+| [Constitution](CONSTITUTION.md) | Binding principles, corrections and protected amendments |
+| [Architecture](ARCHITECTURE.md) | Proposed responsibilities, evidence flow and failure handling |
+| [Evaluation](EVALUATION.md) | How to test accuracy, nuance, consistency and resistance to pressure |
+| [Security](SECURITY.md) | Threats, trust boundaries and safeguards |
+| [Roadmap](ROADMAP.md) | Proposed phases, evidence for completion and current stop point |
+| [Decision register and handoff](docs/decisions/README.md) | Agreed direction, risks and the next question |
+| [Contributing](CONTRIBUTING.md) | Review standards and blocking findings |
+| [Agent guidance](AGENTS.md) | Instructions for coding agents |
+| [Pull request checklist](.github/pull_request_template.md) | Required technical and analytical review |
+
+The policies describe intended safeguards. Their effectiveness remains untested.
