@@ -2,7 +2,7 @@
 
 **Phase 1 · Documentation only · Working title**
 
-The proposed service will help people examine claims and arguments in public discussions. Someone reading a post on X could eventually mention the service to ask what happened, what the evidence supports, or whether an argument follows from its premises. A subscriber could purchase more research capacity. Payment can never buy a favorable answer.
+The proposed service will help people examine claims and arguments in public discussions. Someone could mention the service on X or Bluesky, or select a YouTube comment in a browser, to ask what the evidence supports. These [ways to request a check](docs/decisions/0002-platforms-and-browser-extension.md) are under consideration. The [funding model](docs/decisions/0003-funding-and-allowances.md) is open. Payment can never buy a favorable answer.
 
 There is no running bot, integration, evaluation suite or deployment. No model, stack, hosting service, payment provider or final name has been selected. Implementation requires separate approval.
 

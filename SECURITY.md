@@ -36,6 +36,12 @@ Two failures need separate checks. An attacker might change the durable configur
 
 Assume the prompt could become public. Keep secrets outside it. A filter, hidden prompt or model-based critic alone cannot guarantee protection. See the [OWASP prompt injection prevention guidance](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) for background and the [paired checks](EVALUATION.md#policy-and-prompt-injection-checks) for the proposed verification plan.
 
+## If a browser extension is pursued
+
+Treat both the page and the extension client as untrusted. Request the narrowest permissions for the chosen interaction. Show the selected excerpt and any additional context before transmission. Exclude unrelated page content, hidden fields, credentials, browsing history and sensitive URL parameters. Keep paid credentials and entitlement checks on the server.
+
+Bind the approved excerpt and destination to the request. A page changing after the preview must not silently change what is sent. Verify with synthetic data that cancelling sends nothing, a private check cannot trigger a public reply and a new user cannot retrieve another user's results. See the [proposed viewer flow](docs/decisions/0002-platforms-and-browser-extension.md#a-viewer-checks-a-comment).
+
 ## Data and operations
 
 - Keep credentials and paid calls server-side. Use least privilege, separate environments and managed secret storage. Exclude secrets from public artifacts, repository history, logs and screenshots.

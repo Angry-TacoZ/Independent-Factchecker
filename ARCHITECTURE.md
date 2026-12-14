@@ -20,6 +20,12 @@
 | Corrections and feedback | Report, original finding and new evidence → reassessment and linked update | Reapply the normal checks. Complaint volume cannot determine truth. |
 | Evaluation and regression testing | Versioned cases and candidate configuration → comparison with reference results | Keep test runs isolated from public posting and billing. |
 
+## Requests from different channels
+
+The [browser extension proposal](docs/decisions/0002-platforms-and-browser-extension.md) would let a viewer submit selected text without granting authority to post. Keep the source of the claim separate from the authorized destination of the answer. A public comment can be the subject of a private request. Preserve that boundary in follow-ups, delivery retries, logs and corrections.
+
+The public mention flow below illustrates one channel. A browser request could use the same evidence checks, with an explicit submission instead of a mention and a result displayed in the panel instead of a public reply. Track the [research outcome, delivery and allowance decision](docs/decisions/0003-funding-and-allowances.md#first-discussion) separately for either flow.
+
 ## From mention to reply
 
 The proposed release process supplies a verified, read-only policy version to each request. Public inputs cannot set that version or change permissions. Separate the authority to change policy from the authority to process a mention. See [system prompt protection](SECURITY.md#protecting-the-system-prompt-and-the-reply).

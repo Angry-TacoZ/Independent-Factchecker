@@ -6,7 +6,7 @@ Phase 1 · December 14, 2026
 
 **How should a subscriber's research allowance change when a request ends in a technical failure, a verified partial response or a completed investigation with insufficient evidence?**
 
-Leave all three outcomes open. The proposed starting point is to waive technical failures and count completed investigations even when inconclusive. Partial results, retries and the unit of allowance still need discussion. A response can be required even when no charge is appropriate. This proposal authorizes no billing behavior.
+Leave all three outcomes open. The proposed starting point is to waive technical failures and count completed investigations even when inconclusive. Use the [same investigation under six different outcomes](0003-funding-and-allowances.md#first-discussion) to compare policies. A response can be required even when no charge is appropriate. This proposal authorizes no billing behavior.
 
 ## Direction already agreed
 
@@ -34,12 +34,15 @@ Take these one at a time. The sequence after the allowance discussion is flexibl
 | Model eligibility | Which tests must a candidate pass, which failures disqualify it, and how much evidence is enough? |
 | Initial model choice | Which eligible model or combination of models, if any, fits the research, review, privacy and operating constraints? |
 | Model upgrades | What warrants reevaluation, what improvement justifies switching, and what would trigger a rollback? |
-| Platform and product | What name, license, account eligibility, platform permissions, access tiers, pricing and usage limits make sense? |
+| Funding | What financial goal should guide the [funding options](0003-funding-and-allowances.md#funding-options)? Who may request research and who may read it? |
+| Channels | Should the service work independently of X? Which [channel](0002-platforms-and-browser-extension.md#channel-evidence) should be piloted first? |
+| Browser extension | Should [selected-comment checks](0002-platforms-and-browser-extension.md#a-viewer-checks-a-comment) be private by default? What context may be sent, retained or shared? |
+| Product | What name, license, account eligibility, pricing and usage limits make sense? |
 | Implementation | Which stack, retrieval sources, validation method, identity system, hosting and payment providers fit the approved scope? No selection yet. |
 
 ## Initial assumptions and risks
 
-- X is the intended first channel. Access, thread visibility and reliable delivery have yet to be established. A response can be prepared while posting is impossible.
+- X was the original use case. Bluesky and checking selected YouTube comments are also of interest. No launch order has been chosen. Access, thread visibility and reliable delivery have yet to be established.
 - The service may have only fragments of a conversation. Missing context can alter apparent tone, intent or audience reaction. State coverage explicitly.
 - Direct sources may be wrong and separate publishers can share one origin. Automated checks can miss misleading context. Independent reviewers may share a model's biases.
 - A deterministic fallback can communicate known status. It cannot recover missing facts or compensate for every system outage. Any retained finding must still pass verification.
@@ -48,6 +51,12 @@ Take these one at a time. The sequence after the allowance discussion is flexibl
 
 ## Architecture decision records
 
-No technical decision has been accepted. [0001 · Model eligibility, selection and upgrades](0001-model-eligibility.md) is a discussion draft. Add future records in numbered Markdown files here and link them from this register.
+All three records are discussion drafts. No technical decision has been accepted.
+
+- [0001 · Model eligibility, selection and upgrades](0001-model-eligibility.md)
+- [0002 · Platforms and browser extension](0002-platforms-and-browser-extension.md)
+- [0003 · Funding and research allowances](0003-funding-and-allowances.md)
+
+Add future records in numbered Markdown files here and link them from this register.
 
 Record the date, status, question, constraints, options and tradeoffs, evidence, decision owner, review, consequences and reconsideration triggers. Start as **Proposed**. Mark **Accepted**, **Rejected** or **Superseded** only with supporting evidence. Link replacements and preserve earlier decisions. Use the [constitutional process](../../CONTRIBUTING.md#constitutional-amendments) for changes to principles.
