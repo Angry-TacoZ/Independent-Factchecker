@@ -20,6 +20,14 @@ Public addresses and legislative or judicial hearings are longer-term possibilit
 
 The founder hopes to remain involved and build an independent organization that could employ others to maintain the service. Its legal structure and funding mix remain open. The [financial objective](docs/decisions/0003-funding-and-allowances.md#financial-objective) and [independence rules](docs/decisions/0003-funding-and-allowances.md#funding-independence) apply regardless of who operates or funds it.
 
+### Claim selection and coverage
+
+An impartial assessment of each selected claim cannot establish that selection was impartial. A moderator could submit only one speaker's claims even when others made equally checkable statements.
+
+For moderated discussions, debates and institutional proceedings, define selection criteria in advance, such as public importance, checkability and available evidence. Apply them consistently regardless of affiliation, funding or speaker status. Review whether comparable claims would be selected if the speakers traded places. Verifiable errors may legitimately differ in number. Avoid quotas for checks or findings.
+
+Where appropriate, record who nominated and who selected each claim by role, why it was chosen and which claims were deferred or excluded. Publish the selection method and coverage limits where privacy and access rules permit. Explain gaps such as missing transcripts, unavailable sources or time constraints. Avoid inferring a speaker's overall accuracy from selected claims. Selection for coverage does not alter the [response duty for accepted requests](CONSTITUTION.md).
+
 ## Current stop point
 
 The [Mozilla Fellowship Letter of Intent](GRANT_READINESS.md#mozilla-fellowship) was submitted on December 15, 2026. The benchmark and reader record remain proposals. No benchmark has run and no prototype is available.

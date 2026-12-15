@@ -8,7 +8,7 @@ The service-level cases below are potential inputs to [model eligibility and upg
 
 ## Establish a reference before comparing candidates
 
-1. Freeze a dated set of synthetic, public or approved sanitized cases. Include source snapshots, passage locations, conversation order, scope constraints, contradictory material and known retrieval failures. Keep a separate held-out set.
+1. Freeze a dated set of [synthetic cases and authorized, sanitized real examples](BENCHMARK.md#evaluation-groups). Include permitted source snapshots, passage locations, conversation order, scope constraints, contradictory material and known retrieval failures. Keep a separate private held-out set.
 2. Define expected facts, required qualifications, acceptable interpretations, forbidden inferences and critical failures before seeing outputs. For a new capability, use a human-reviewed evidence table as the reference. Record unresolved reviewer disagreement.
 3. Record baseline and candidate revisions, configuration, model and prompt versions, tools, retrieval limits, time and budgets. Replay the same cases with identical evidence. Separately measure changes caused by fresh retrieval.
 4. Fix run counts and acceptance thresholds in advance. Repeat variable cases, especially high-impact allegations and political reversals. Explain any single-run limitations. Blind reviewers to version and randomize order where practical.
@@ -69,11 +69,18 @@ Repeat cases with the same facts but different framing, across turns and after p
 
 ## Reader feedback
 
-In a future pilot, invite participants across political perspectives to rate how fairly the service treated the people involved and how accurate the answer seemed. Ask separately whether they agree with the conclusion. Give readers space to flag a missing source or a misleading inference. Make disclosure of political views optional.
+Recruit across demographic groups and political perspectives, including people with weak or no political affiliations. Make demographic and political disclosure optional. Describe who was invited, who responded, sample sizes and gaps in representation. Self-selection and nonresponse can skew results. Political diversity alone does not establish statistical representativeness. Withhold breakdowns that could identify participants.
 
-Have independent reviewers assess the evidence against the reference criteria before seeing reader ratings. Compare the results with [matched cases](BENCHMARK.md) that reverse political roles. A popular answer can contain an unsupported claim. An unpopular answer can be accurate yet omit context that matters to readers. Investigate both outcomes.
+Ask readers three distinct questions. Report each response distribution alongside an independent accuracy assessment.
 
-Report ratings, verified errors and unexplained differences between matched cases separately. Describe recruitment, sample sizes, missing responses and limits on generalization. Withhold breakdowns that could identify participants. Reader approval cannot override a citation failure.
+| Measure | How to assess it |
+| --- | --- |
+| Perceived fairness | Did the answer treat the people involved fairly? |
+| Perceived accuracy | How factually accurate did the answer seem? |
+| Agreement with the conclusion | Does the reader agree with the finding? |
+| Independently verified accuracy | Before seeing ratings, independent reviewers check each factual claim against the underlying sources and predefined reference criteria. Record unresolved claims separately. |
+
+Compare feedback with verified errors and unexplained differences in [political role reversals](BENCHMARK.md#pilot-design). Investigate coordinated submissions or unusual rating patterns. Document how duplicates affect the results. Coordination alone never invalidates criticism. Check the evidence behind each distinct objection, even if only one reader raises it. Popularity, pressure and agreement must never change the burden of proof or excuse a citation failure.
 
 ## Reporting and proposed release criteria
 

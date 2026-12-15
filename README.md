@@ -11,7 +11,7 @@ There is no running bot, integration, evaluation suite or deployment. No model, 
 ## What readers can examine today
 
 - **Who can change the rules?** The [amendment procedure](CONTRIBUTING.md#constitutional-amendments) requires independent review even for changes proposed by the founder. The [AI reviewer criteria](docs/decisions/0001-model-eligibility.md#ai-reviewers-of-proposed-service-changes) address shared blind spots.
-- **How would we know it works?** The [proposed benchmark](BENCHMARK.md) includes 80 scenarios in 40 matched pairs. The [evaluation plan](EVALUATION.md#reader-feedback) separates factual accuracy, consistent treatment and readers' perceptions of fairness.
+- **How would we know it works?** The [benchmark proposal](BENCHMARK.md#evaluation-groups) combines controlled comparisons, authorized real discussions and private blind tests. The [evaluation plan](EVALUATION.md#reader-feedback) distinguishes verified accuracy, perceived accuracy, perceived fairness and agreement with the conclusion.
 - **What comes next?** The [roadmap](ROADMAP.md) describes the work before a pilot. The [proposed fellowship schedule](GRANT_READINESS.md#proposed-fellowship-schedule) explains what funding could enable.
 
 ## What a useful answer looks like

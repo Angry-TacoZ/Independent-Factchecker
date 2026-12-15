@@ -48,9 +48,11 @@ This schedule assumes a prototype and reviewed reference cases are available at 
 | Quarter | Proposed work and evidence |
 | --- | --- |
 | 1 | Compare models on the same cases. Report citation errors, political role reversals, constitutional failures, manipulation attempts and inference costs. |
-| 2 | If access, security and reliability checks pass, pilot one channel with consenting participants across political perspectives. Compare independent accuracy assessments with reader feedback. |
-| 3 | Investigate errors shared by reviewers, publish preliminary findings and assess whether another channel is feasible. Document any changes and retest affected cases. |
+| 2 | If access, security and reliability checks pass, pilot one channel with consenting participants, including those without strong political affiliations. Compare independent accuracy assessments with [reader feedback](EVALUATION.md#reader-feedback). |
+| 3 | Check reviewer agreements and disagreements against source evidence. Publish preliminary findings and assess whether another channel is feasible. Document changes and retest affected cases. |
 | 4 | Release open code, research findings and reusable evaluation materials after privacy review. Publish a cost model and a plan for sustaining access without granting funders editorial control. |
+
+For the third-quarter comparison, record each review before revealing the others. Verify each claim against the original passages in context, trace shared sources and compare findings with [independent reference judgments](BENCHMARK.md#what-reviewers-receive). Reviewer consensus can never replace source verification. Report individual errors separately from mistakes reviewers make together. Assess correlated errors across cases without assuming a shared cause from one example. Where evidence permits multiple interpretations or cannot resolve a dispute, record it as unresolved without assigning an error by vote.
 
 ### Applicant and partner checks
 
