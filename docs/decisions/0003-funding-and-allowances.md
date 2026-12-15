@@ -1,6 +1,6 @@
 # 0003 · Funding and research allowances
 
-**Financial objective, funding independence, organizational purchases and conditional allowance policy accepted by James · December 15, 2026.**
+**Financial objective, funding independence, organizational purchases, public credit distribution and conditional allowance policy accepted by James · December 15, 2026.**
 
 ## Financial objective
 
@@ -16,7 +16,11 @@ For example, a group can spend its credits asking whether a rival's claim is acc
 
 Organizations may buy credits for their own members, contribute credits to a shared pool available to everyone, or split their purchase between both. The organization chooses the allocation. The same standards of evidence and independence apply in either case.
 
-Public pool distribution, funding disclosures and the unit of research capacity remain open.
+## Public credit distribution
+
+Apply a daily limit per user and adjust the shared public budget as available credits and demand change. A request can use public credits only within both limits. These limits govern access to the pool and have no bearing on analytical conclusions.
+
+The amounts, reset timing, budget adjustment method, safeguards against multiple accounts, funding disclosures and unit of research capacity remain open.
 
 ## Allowance policy
 
