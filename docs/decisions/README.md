@@ -4,11 +4,12 @@ Phase 1 · Updated December 15, 2026
 
 ## First question for the next discussion
 
-**How should the public register show refunded or reversed contributions?**
+**When intent is ambiguous, should the service weigh possible motives by default or only when asked?**
 
 ## Direction already agreed
 
 - Prioritize [financial sustainability](0003-funding-and-allowances.md#financial-objective) and leave future commercial growth open.
+- Follow the agreed [financial reporting](0003-funding-and-allowances.md#financial-reporting), [commercial independence](0003-funding-and-allowances.md#commercial-independence) and [customer access](0003-funding-and-allowances.md#customer-access-and-pricing) policies in items 13–42.
 - Apply [funding independence](0003-funding-and-allowances.md#funding-independence) to all purchasers. Political affiliation does not affect eligibility. Payment buys research capacity only.
 - Allow [organizational purchases](0003-funding-and-allowances.md#organizational-purchases) for members, the shared public pool or both.
 - Combine daily per-user limits with a [dynamic public budget](0003-funding-and-allowances.md#public-credit-distribution).
@@ -41,8 +42,8 @@ Take these one at a time. The sequence is flexible.
 | Model eligibility | Which tests must a candidate pass, which failures disqualify it, and how much evidence is enough? |
 | Initial model choice | Which eligible model or combination of models, if any, fits the research, review, privacy and operating constraints? |
 | Model upgrades | What warrants reevaluation, what improvement justifies switching, and what would trigger a rollback? |
-| Funding | What access is available without payment at launch? Who may read results? Which [funding options](0003-funding-and-allowances.md#funding-options) support these choices? |
-| Grants | Which [research funding route](../../GRANT_READINESS.md) fits the project? How should research funding be disclosed separately from purchases of public credits? |
+| Funding | Which [funding options](0003-funding-and-allowances.md#funding-options) are sustainable at measured costs? |
+| Grants | Which [research funding route](../../GRANT_READINESS.md) fits the project and its disclosure requirements? |
 | Channels | Should the service work independently of X? Which [channel](0002-platforms-and-browser-extension.md#channel-evidence) should be piloted first? |
 | Browser extension | Should [selected-comment checks](0002-platforms-and-browser-extension.md#a-viewer-checks-a-comment) be private by default? What context may be sent, retained or shared? |
 | Product | What name, license, account eligibility, pricing and usage limits make sense? |
@@ -59,7 +60,7 @@ Take these one at a time. The sequence is flexible.
 
 ## Architecture decision records
 
-Record 0003 contains the agreed financial objective, funding independence, organizational purchases, public credit distribution, funding transparency, concentration safeguards and conditional allowance policy. Other proposals remain open. No technical decision has been accepted.
+Record 0003 contains the agreed funding and customer policies, exploratory directions and deferred decisions. No technical decision has been accepted.
 
 - [0001 · Model eligibility, selection and upgrades](0001-model-eligibility.md)
 - [0002 · Platforms and browser extension](0002-platforms-and-browser-extension.md)

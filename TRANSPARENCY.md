@@ -4,6 +4,8 @@
 
 ## From reply to evidence
 
+Under the [access policy](docs/decisions/0003-funding-and-allowances.md#customer-access-and-pricing), published investigations and their supporting evidence are free to read. Anyone may request a correction or appeal for free, without subscribing.
+
 A public reply would link to a stable, versioned investigation record. Keep material qualifications and [required funding disclosures](docs/decisions/0003-funding-and-allowances.md#disclosure-in-the-answer) in the reply itself. A private check remains visible only to its authorized audience. A link or correction must never widen that audience.
 
 | Reader action | What the record should show |

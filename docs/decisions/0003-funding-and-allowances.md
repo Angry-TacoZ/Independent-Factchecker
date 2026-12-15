@@ -1,6 +1,6 @@
 # 0003 · Funding and research allowances
 
-**Financial objective, funding independence, organizational purchases, public credit distribution, funding transparency, concentration safeguards and conditional allowance policy accepted by James · December 15, 2026.**
+**Policy direction accepted by James · December 15, 2026.** Items 13–42 retain the discussion numbering. Exploratory items authorize consideration only. No billing or implementation is authorized.
 
 ## Financial objective
 
@@ -8,7 +8,7 @@ Cover the cost of operating the service sustainably first. Leave future commerci
 
 ## Funding independence
 
-[Research grants](../../GRANT_READINESS.md) are subject to the same independence principles. Funders may support defined research deliverables but cannot direct conclusions, veto publication, suppress negative results or influence corrections. How grants are reported separately from public pool purchases remains open.
+[Research grants](../../GRANT_READINESS.md) are subject to the same independence principles. Funders may support defined research deliverables but cannot direct conclusions, veto publication, suppress negative results or influence corrections. See [financial reporting](#financial-reporting) for grant disclosures.
 
 Individuals and organizations, including political parties and campaigns, may purchase research capacity on the same terms regardless of affiliation. Payment buys credits only. A purchaser can submit a question under the ordinary rules but gains no authority over source selection, analytical standards, conclusions, publication or corrections. The service may investigate a purchaser's own claims under the same standards.
 
@@ -46,7 +46,29 @@ Include both shares in the answer. For example, “This former contributor provi
 
 Publish public pool contributions immediately upon payment confirmation. Exclude pending payments. Automatically recalculate all affected contributors' shares and disclosure tiers when a payment, refund or reversal is confirmed. A change to the pool total can change another contributor's share even if their own contribution stays the same.
 
-When a contribution leaves the rolling 12-month window, automatically recalculate rolling shares and tiers even if no new payment arrives. Aging alone leaves lifetime totals and historical disclosures intact. How to display refunds and reversals in the public history remains open.
+When a contribution leaves the rolling 12-month window, automatically recalculate rolling shares and tiers even if no new payment arrives. Aging alone leaves lifetime totals and historical disclosures intact.
+
+## Financial reporting
+
+13. For refunds and reversals, preserve the original amount and date, record each dated adjustment and show the resulting net contribution.
+14. Reject anonymous organizational contributions to the public pool.
+15. Protect individual identities and report their contributions in aggregate. Check for organizations concealing funding through intermediaries without publishing personal details.
+16. Maintain a permanent public history of organizational contributions and adjustments, including contributions fully reversed.
+17. Disclose grant providers, amounts, dates, purposes and material conditions separately from public pool purchases.
+18. Report significant noncash support separately, including cloud credits, donated infrastructure and professional services. Explain the valuation method.
+19. Publish quarterly summaries of funding, operating expenses, research volume and funding concentration alongside the continuously updated register.
+20. Offer downloadable, machine-readable financial transparency reports.
+
+## Commercial independence
+
+21. Reject contractual terms that grant influence over analytical outcomes.
+22. Document attempted interference. Publicly disclose substantiated material attempts subject to legal and privacy review.
+23. Avoid advertising during initial development and launch.
+24. Accept paid research questions without promising conclusions. Sponsors cannot suppress commissioned public findings. Private checks retain their agreed audience.
+25. Reject exclusivity that restricts legitimate access by competitors or political opponents.
+26. Protect constitutional independence in any future investment agreements.
+27. Initially target six months of essential operating expenses in independent reserves. Review the target against measured costs and the loss of a major contributor.
+28. Aggregate organizations under verified common control when calculating concentration. Preserve individual contribution records and count each payment once.
 
 ## Funding concentration and reserves
 
@@ -61,7 +83,7 @@ Accept public pool contributions without a per-organization cap. Use graduated d
 
 Maintain independent operating reserves sufficient to keep the service running if any single contributor withdraws. Assess that risk against actual operating costs and remaining income. An organization supplying 80% of the public pool might account for a much smaller share of total revenue. Treat the public funding share and the operating shortfall as separate measures.
 
-The reserve target and coverage period remain open. No reserve balance has been verified.
+The six-month target is a planning objective. No reserve balance has been verified.
 
 ## Allowance policy
 
@@ -82,6 +104,23 @@ For example, reviewing a recording and an audit and finding the evidence inconcl
 
 Track research, delivery and allowance changes separately. How to handle an uncertain delivery receipt, reservations and retry reconciliation remains open. This decision does not authorize billing or implementation.
 
+## Customer access and pricing
+
+29. Explore subscriptions, prepaid credits and organizational purchases together. The final mix remains open.
+30. Offer limited introductory credits and access to the shared public pool.
+31. Make published investigations and their supporting evidence free to read. Identify any third-party access restrictions.
+32. Offer subscribers private investigations, including through a future browser extension.
+33. Apply identical analytical and evidentiary standards across all payment tiers.
+34. Show the credit requirement before starting research, especially for expensive requests.
+35. Provide straightforward self-service cancellation without retention pressure.
+36. Require explicit authorization before any additional charge. No automatic overages.
+37. Avoid expiration for separately purchased credits, subject to applicable requirements and accounting feasibility.
+38. Permit limited rollover of subscription credits. The cap remains open.
+39. Keep corrections and appeals free for everyone, including nonsubscribers.
+40. Use one account and a shared allowance across supported platforms where permitted. Keep subscriber status out of public replies.
+41. Never sell personal information, research history or political preference data.
+42. Explore subsidized access for students, educators, independent journalists and nonprofit organizations.
+
 ## Funding options
 
 | Approach | Benefit | Risk to examine |
@@ -92,7 +131,7 @@ Track research, delivery and allowance changes separately. How to handle an unce
 | Limited free access with paid capacity | Lets new users try a check before paying | Abuse and unexpected demand could exhaust the free budget. |
 | Voluntary support | Broad access without charging per request | Funding may fluctuate independently of usage. |
 
-Who can request research and who can read the result are separate decisions. A public reply could serve many readers. A private browser check could serve one person. Decide whether they share an allowance, whether unused units expire and what users see before authorizing work. Avoid exposing subscriber status in a public reply.
+Defer prices, dollar-to-credit conversion, monthly allowances, rollover limits, payment processor, corporate structure and jurisdiction, specific grant applications, investor participation and equity arrangements, and launch platform.
 
 ## Cost evidence
 
