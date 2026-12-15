@@ -32,9 +32,11 @@ Ordinary customer purchases remain private. For a split purchase, disclose only 
 
 Whenever a fact-check investigates an organization that contributed to the public pool, disclose the relationship in the answer itself. Apply the same rule to favorable, unfavorable, mixed and inconclusive findings. A register link may supplement the disclosure but cannot replace it. Use verified public contribution records and keep ordinary purchases private.
 
-For example, “The organization reviewed here contributed 20% of public pool funding in November 2026. It has no editorial authority over these findings.”
+The disclosure obligation never expires. Distinguish current and former contributors explicitly. If current status is unclear, give the verified dates and state the uncertainty. Never infer continuing support from a historical payment.
 
-The reporting period, update frequency, treatment of past contributions and handling of refunds remain open.
+For example, “This organization is a former contributor. It provided 20% of public pool funding in November 2026. It has no editorial authority over these findings.”
+
+The reporting period, update frequency and handling of refunds remain open.
 
 ## Allowance policy
 
