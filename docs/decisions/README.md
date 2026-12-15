@@ -4,7 +4,7 @@ Phase 1 · Updated December 15, 2026
 
 ## First question for the next discussion
 
-**Above what percentage of public pool funding should a single contributor trigger a prominent concentration warning?**
+**What reporting period should determine each contributor's share of public pool funding?**
 
 ## Direction already agreed
 
@@ -14,7 +14,7 @@ Phase 1 · Updated December 15, 2026
 - Combine daily per-user limits with a [dynamic public budget](0003-funding-and-allowances.md#public-credit-distribution).
 - Publish [public pool contributions](0003-funding-and-allowances.md#funding-transparency) by organization, amount, date and percentage of total pool funding. Keep ordinary purchases private.
 - [Disclose the funding relationship in the answer](0003-funding-and-allowances.md#disclosure-in-the-answer) for current and former contributors indefinitely. Identify their status regardless of the outcome.
-- Accept uncapped public contributions, [flag concentrated funding and maintain independent reserves](0003-funding-and-allowances.md#funding-concentration-and-reserves) against the loss of any one contributor.
+- Accept uncapped public contributions, [flag concentration at 10%, 25% and 50%](0003-funding-and-allowances.md#funding-concentration-and-reserves) and maintain independent reserves against the loss of any one contributor. Every funding disclosure must state that contributors have no editorial control.
 - If usage is metered, follow the [approved allowance policy](0003-funding-and-allowances.md#allowance-policy). Completed inconclusive research counts. Technical failures and corrections are free.
 - Protect the constitution with explicit justification, documented consequences, independent review and permanent amendment history.
 - Analyze explicit and implicit meaning. Distinguish reasonable interpretations, observed effects and established intent. Scrutinize the requester and operator equally.

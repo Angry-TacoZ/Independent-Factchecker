@@ -34,17 +34,26 @@ Whenever a fact-check investigates an organization that contributed to the publi
 
 The disclosure obligation never expires. Distinguish current and former contributors explicitly. If current status is unclear, give the verified dates and state the uncertainty. Never infer continuing support from a historical payment.
 
-For example, “This organization is a former contributor. It provided 20% of public pool funding in November 2026. It has no editorial authority over these findings.”
+Every funding disclosure, including register entries and shortened replies, must explicitly state that contributors have no editorial control. Keep this statement at every concentration level, including for former contributors.
+
+For example, “This organization is a former contributor. It provided 20% of public pool funding in November 2026, making it a significant contributor that month. It had no editorial control then and has none today.”
 
 The reporting period, update frequency and handling of refunds remain open.
 
 ## Funding concentration and reserves
 
-Accept public pool contributions without a per-organization cap. Prominently flag any organization whose share of total public pool funding exceeds a threshold set in advance. Continue disclosing all contributions below that threshold.
+Accept public pool contributions without a per-organization cap. Use graduated disclosures based on each organization's unrounded share of total public pool funding for the stated period. Prominently flag shares starting at 10%. These labels describe funding concentration only.
+
+| Share of public pool funding | Disclosure level |
+| --- | --- |
+| Below 10% | Standard disclosure |
+| 10% to under 25% | Significant contributor |
+| 25% to under 50% | High funding concentration |
+| 50% or more | Half or more of public pool funding |
 
 Maintain independent operating reserves sufficient to keep the service running if any single contributor withdraws. Assess that risk against actual operating costs and remaining income. An organization supplying 80% of the public pool might account for a much smaller share of total revenue. Treat the public funding share and the operating shortfall as separate measures.
 
-The warning threshold, reserve target and coverage period remain open. No reserve balance has been verified.
+The reserve target and coverage period remain open. No reserve balance has been verified.
 
 ## Allowance policy
 
