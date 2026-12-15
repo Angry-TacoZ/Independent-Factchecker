@@ -24,7 +24,9 @@ The amounts, reset timing, budget adjustment method, safeguards against multiple
 
 ## Funding transparency
 
-Publish each contributing organization's name, the amount and date of each public pool contribution, and the organization's percentage of total public pool funding. Show the reporting period and total pool funding so readers can verify the percentage by summing the organization's contributions and dividing by the total for the same period.
+Publish each contributing organization's name and the amount and date of each public pool contribution. Report two shares side by side as of the same date, one for the rolling 12 months and one for the lifetime of the pool. For each period, show the dates and total pool funding. Divide the organization's contributions in that period by the pool total for that same period.
+
+Apply the concentration tiers independently to each share. If a period has no pool funding, label its share “not applicable” and omit its tier. A 0% share means the pool received funds but the organization contributed nothing during that period.
 
 Ordinary customer purchases remain private. For a split purchase, disclose only the portion directed to the public pool. For example, if an organization spends $800 on member credits and contributes $200 to a pool funded with $1,000 in total that period, the public record shows the organization, contribution date, $200 and 20%. The member purchase stays private.
 
@@ -36,9 +38,9 @@ The disclosure obligation never expires. Distinguish current and former contribu
 
 Every funding disclosure, including register entries and shortened replies, must explicitly state that contributors have no editorial control. Keep this statement at every concentration level, including for former contributors.
 
-For example, “This organization is a former contributor. It provided 20% of public pool funding in November 2026, making it a significant contributor that month. It had no editorial control then and has none today.”
+Include both shares in the answer. For example, “This former contributor provided 0% of public pool funding over the past 12 months and 20% since the pool began, making it a significant lifetime contributor. It had no editorial control then and has none today.”
 
-The reporting period, update frequency and handling of refunds remain open.
+The update frequency and handling of refunds remain open.
 
 ## Funding concentration and reserves
 

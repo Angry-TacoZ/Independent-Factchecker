@@ -4,7 +4,7 @@ Phase 1 · Updated December 15, 2026
 
 ## First question for the next discussion
 
-**What reporting period should determine each contributor's share of public pool funding?**
+**How often should the public funding register be updated?**
 
 ## Direction already agreed
 
@@ -12,7 +12,7 @@ Phase 1 · Updated December 15, 2026
 - Apply [funding independence](0003-funding-and-allowances.md#funding-independence) to all purchasers. Political affiliation does not affect eligibility. Payment buys research capacity only.
 - Allow [organizational purchases](0003-funding-and-allowances.md#organizational-purchases) for members, the shared public pool or both.
 - Combine daily per-user limits with a [dynamic public budget](0003-funding-and-allowances.md#public-credit-distribution).
-- Publish [public pool contributions](0003-funding-and-allowances.md#funding-transparency) by organization, amount, date and percentage of total pool funding. Keep ordinary purchases private.
+- Publish [public pool contributions](0003-funding-and-allowances.md#funding-transparency) by organization, amount and date. Show rolling 12-month and lifetime shares together. Keep ordinary purchases private.
 - [Disclose the funding relationship in the answer](0003-funding-and-allowances.md#disclosure-in-the-answer) for current and former contributors indefinitely. Identify their status regardless of the outcome.
 - Accept uncapped public contributions, [flag concentration at 10%, 25% and 50%](0003-funding-and-allowances.md#funding-concentration-and-reserves) and maintain independent reserves against the loss of any one contributor. Every funding disclosure must state that contributors have no editorial control.
 - If usage is metered, follow the [approved allowance policy](0003-funding-and-allowances.md#allowance-policy). Completed inconclusive research counts. Technical failures and corrections are free.
