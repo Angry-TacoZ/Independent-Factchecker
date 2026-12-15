@@ -4,7 +4,7 @@ Phase 1 · Updated December 15, 2026
 
 ## First question for the next discussion
 
-**Should a fact-check about a public pool contributor disclose that relationship in the answer itself?**
+**How long should answers disclose a past contribution after an organization stops funding the public pool?**
 
 ## Direction already agreed
 
@@ -13,6 +13,7 @@ Phase 1 · Updated December 15, 2026
 - Allow [organizational purchases](0003-funding-and-allowances.md#organizational-purchases) for members, the shared public pool or both.
 - Combine daily per-user limits with a [dynamic public budget](0003-funding-and-allowances.md#public-credit-distribution).
 - Publish [public pool contributions](0003-funding-and-allowances.md#funding-transparency) by organization, amount, date and percentage of total pool funding. Keep ordinary purchases private.
+- [Disclose the funding relationship in the answer](0003-funding-and-allowances.md#disclosure-in-the-answer) whenever a contributor is investigated, regardless of the outcome.
 - If usage is metered, follow the [approved allowance policy](0003-funding-and-allowances.md#allowance-policy). Completed inconclusive research counts. Technical failures and corrections are free.
 - Protect the constitution with explicit justification, documented consequences, independent review and permanent amendment history.
 - Analyze explicit and implicit meaning. Distinguish reasonable interpretations, observed effects and established intent. Scrutinize the requester and operator equally.

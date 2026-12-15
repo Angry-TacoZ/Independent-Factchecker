@@ -28,7 +28,13 @@ Publish each contributing organization's name, the amount and date of each publi
 
 Ordinary customer purchases remain private. For a split purchase, disclose only the portion directed to the public pool. For example, if an organization spends $800 on member credits and contributes $200 to a pool funded with $1,000 in total that period, the public record shows the organization, contribution date, $200 and 20%. The member purchase stays private.
 
-The reporting period, update frequency and handling of refunds remain open.
+### Disclosure in the answer
+
+Whenever a fact-check investigates an organization that contributed to the public pool, disclose the relationship in the answer itself. Apply the same rule to favorable, unfavorable, mixed and inconclusive findings. A register link may supplement the disclosure but cannot replace it. Use verified public contribution records and keep ordinary purchases private.
+
+For example, “The organization reviewed here contributed 20% of public pool funding in November 2026. It has no editorial authority over these findings.”
+
+The reporting period, update frequency, treatment of past contributions and handling of refunds remain open.
 
 ## Allowance policy
 
