@@ -1,23 +1,27 @@
 # 0003 · Funding and research allowances
 
-**Proposed for discussion · December 14, 2026**
+**Allowance policy accepted by James · December 15, 2026. Funding options remain proposals.**
 
-Sustainability matters. The financial target, revenue model, prices, payment provider and charge policy are undecided. The [constitution](../../CONSTITUTION.md) sets the boundary. A customer can buy access or research capacity. The verdict, standard of proof and treatment of corrections must remain independent.
+The financial target, revenue model, prices and payment provider remain open. The [constitution](../../CONSTITUTION.md) protects independence regardless of who pays.
 
-## First discussion
+## Allowance policy
 
-Use one example throughout. A subscriber asks the service to check a quote against an audit. Assume for discussion that a single investigation can use one unit of allowance.
+If the service uses credits or a research allowance, count completed work without rewarding definitive verdicts. Charging only for certainty could encourage overstating weak evidence.
 
-| What happened | What the subscriber receives | Choice to discuss |
-| --- | --- | --- |
-| The source service timed out before retrieval. | A fixed notice that the check could not finish. | Waive the unit or restore it if reserved? |
-| The audit was verified, but the recording was inaccessible. | A cited audit finding and an explicit gap about the quote. | Waive, discount or count a partial result? Should scope agreed up front matter? |
-| Both sources were checked. The audit itself was inconclusive. | A completed analysis explaining why the evidence cannot settle the claim. | Count the research even though there is no definitive verdict? |
-| The answer was verified, but delivery is uncertain. | Possibly nothing until delivery is reconciled. | When should the unit be counted or released? |
-| The same request is delivered twice by the platform. | One investigation with a repeated event. | How will the service recognize retries and prevent duplicate charges? |
-| A reader points out a material error by the service. | A reassessment and a linked correction if warranted. | How should corrections remain accessible without requiring a purchase? |
+| Outcome | Allowance used |
+| --- | --- |
+| Completed and delivered investigation | Full credit |
+| Completed and delivered investigation with inconclusive evidence | Full credit |
+| Partial result due to technical limitations | No charge |
+| AI provider failure preventing completion | No charge |
+| Citation verification failure preventing an answer | No charge |
+| Delivery failure | No charge |
+| Duplicate request caused by a system error | No additional charge |
+| Correction of the service's own mistake | No charge |
 
-Record research performed, delivery and allowance changes separately. A technical failure can cost the operator money even if the subscriber owes nothing. A rule that rewards definitive verdicts could pressure the service to overstate weak evidence. Compare policies against this risk before choosing one.
+For example, reviewing a recording and an audit and finding the evidence inconclusive counts as completed research. If a technical failure prevents reviewing the recording, the partial result costs the subscriber nothing. Delivering a fallback notice alone does not count as completing research.
+
+Track research, delivery and allowance changes separately. How to handle an uncertain delivery receipt, reservations and retry reconciliation remains open. This decision does not authorize billing or implementation.
 
 ## Funding options
 

@@ -15,7 +15,7 @@
 | Independent critique and validation | Evidence and draft findings → challenges, failed checks and supported revisions | Test the strongest material objections and reverse roles. Cannot waive a citation failure. |
 | Response generation | Reviewed findings → proposed wording and evidence identifiers | Cannot invent destinations, approve wording or publish. |
 | Citation verification | Final claims and identifiers → support decisions and verified links | Check the exact wording readers will receive, including quoted text and context. |
-| Usage and cost management | Budget, work performed and outcome → resource accounting | Enforce bounds. Subscriber charging remains open. No influence over conclusions. |
+| Usage and cost management | Budget, work performed and outcome → resource accounting | Enforce bounds. Apply the allowance policy if metered. No influence over conclusions. |
 | Audit logging | Stage events → restricted record of versions, evidence, decisions and delivery | Minimize sensitive data. Separate identifiers from analysis where possible. |
 | Corrections and feedback | Report, original finding and new evidence → reassessment and linked update | Reapply the normal checks. Complaint volume cannot determine truth. |
 | Evaluation and regression testing | Versioned cases and candidate configuration → comparison with reference results | Keep test runs isolated from public posting and billing. |
@@ -24,7 +24,7 @@
 
 The [browser extension proposal](docs/decisions/0002-platforms-and-browser-extension.md) would let a viewer submit selected text without granting authority to post. Keep the source of the claim separate from the authorized destination of the answer. A public comment can be the subject of a private request. Preserve that boundary in follow-ups, delivery retries, logs and corrections.
 
-The public mention flow below illustrates one channel. A browser request could use the same evidence checks, with an explicit submission instead of a mention and a result displayed in the panel instead of a public reply. Track the [research outcome, delivery and allowance decision](docs/decisions/0003-funding-and-allowances.md#first-discussion) separately for either flow.
+The public mention flow below illustrates one channel. A browser request could use the same evidence checks, with an explicit submission instead of a mention and a result displayed in the panel instead of a public reply. Track the [research outcome, delivery and allowance decision](docs/decisions/0003-funding-and-allowances.md#allowance-policy) separately for either flow.
 
 ## From mention to reply
 
@@ -36,7 +36,7 @@ The proposed release process supplies a verified, read-only policy version to ea
 4. **Assess.** For each finding, record the precise proposition, evidence for and against, relationship to each passage, assumptions, uncertainty and dependencies. Distinguish an author's assertion from independent corroboration. Explain any inference beyond the sources.
 5. **Challenge.** Independently compare the evidence with the stated premises and conclusion. Check for omitted context, stronger alternative explanations, pressure to agree and inconsistent standards. A second model might repeat the same error. The form of independent review is open.
 6. **Compose and verify.** Generate a draft using evidence identifiers. Resolve links from the verified source records. Validate each citation against the final claim and recheck meaning after shortening or splitting the reply. A user-supplied URL must pass the same checks. Keep only approved text and links.
-7. **Deliver.** The platform adapter checks that the exact text, links and reply target match the approved response or a permitted deterministic fallback. Track the receipt and avoid duplicate replies after ambiguous delivery failures. Record actual work and outcome separately. Apply any future charging rule only after its approval.
+7. **Deliver.** The platform adapter checks that the exact text, links and reply target match the approved response or a permitted deterministic fallback. Track the receipt and avoid duplicate replies after ambiguous delivery failures. Record actual work and outcome separately. A fallback notice alone never consumes a credit.
 
 Changes to a premise, quotation or source invalidate dependent judgments. Recheck affected text before delivery. If a later correction changes a published finding, link the corrected version to the original, identify the error and notify affected readers where the platform permits.
 
@@ -60,7 +60,7 @@ Select a prewritten response using observed stage outcomes, without calling a mo
 | Several stages fail or state is unknown | Use a minimal accurate notice such as “We couldn't complete this check. No verified conclusion is available.” |
 | Delivery fails | Keep the approved response pending. Reconcile uncertain delivery before bounded retries. Record unresolved delivery rather than claiming success. |
 
-The goal is a response for every accepted request. A platform outage, deleted post or loss of posting access can prevent delivery. Response generation and confirmed delivery are distinct outcomes. Retry timing, escalation and subscriber allowances remain open.
+The goal is a response for every accepted request. A platform outage, deleted post or loss of posting access can prevent delivery. Response generation and confirmed delivery are distinct outcomes. Retry timing, escalation and reconciliation of uncertain receipts remain open.
 
 ## Provider independence
 

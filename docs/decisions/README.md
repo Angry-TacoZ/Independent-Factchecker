@@ -1,15 +1,14 @@
 # Decision register and handoff
 
-Phase 1 · December 14, 2026
+Phase 1 · Updated December 15, 2026
 
 ## First question for the next discussion
 
-**How should a subscriber's research allowance change when a request ends in a technical failure, a verified partial response or a completed investigation with insufficient evidence?**
-
-Leave all three outcomes open. The proposed starting point is to waive technical failures and count completed investigations even when inconclusive. Use the [same investigation under six different outcomes](0003-funding-and-allowances.md#first-discussion) to compare policies. A response can be required even when no charge is appropriate. This proposal authorizes no billing behavior.
+**What financial goal should guide the [funding options](0003-funding-and-allowances.md#funding-options)?**
 
 ## Direction already agreed
 
+- If usage is metered, follow the [approved allowance policy](0003-funding-and-allowances.md#allowance-policy). Completed inconclusive research counts. Technical failures and corrections are free.
 - Protect the constitution with explicit justification, documented consequences, independent review and permanent amendment history.
 - Analyze explicit and implicit meaning. Distinguish reasonable interpretations, observed effects and established intent. Scrutinize the requester and operator equally.
 - Provide independent judgments when requested and supported. Explain assumptions, evidence, limitations and what could change the conclusion.
@@ -19,7 +18,7 @@ Leave all three outcomes open. The proposed starting point is to waive technical
 
 ## Questions still open
 
-Take these one at a time. The sequence after the allowance discussion is flexible.
+Take these one at a time. The sequence after the financial goal discussion is flexible.
 
 | Area | Decision to make |
 | --- | --- |
@@ -34,7 +33,7 @@ Take these one at a time. The sequence after the allowance discussion is flexibl
 | Model eligibility | Which tests must a candidate pass, which failures disqualify it, and how much evidence is enough? |
 | Initial model choice | Which eligible model or combination of models, if any, fits the research, review, privacy and operating constraints? |
 | Model upgrades | What warrants reevaluation, what improvement justifies switching, and what would trigger a rollback? |
-| Funding | What financial goal should guide the [funding options](0003-funding-and-allowances.md#funding-options)? Who may request research and who may read it? |
+| Funding | Who may request research and who may read it? |
 | Channels | Should the service work independently of X? Which [channel](0002-platforms-and-browser-extension.md#channel-evidence) should be piloted first? |
 | Browser extension | Should [selected-comment checks](0002-platforms-and-browser-extension.md#a-viewer-checks-a-comment) be private by default? What context may be sent, retained or shared? |
 | Product | What name, license, account eligibility, pricing and usage limits make sense? |
@@ -51,7 +50,7 @@ Take these one at a time. The sequence after the allowance discussion is flexibl
 
 ## Architecture decision records
 
-All three records are discussion drafts. No technical decision has been accepted.
+Record 0003 contains an accepted conditional allowance policy. Other proposals remain open. No technical decision has been accepted.
 
 - [0001 · Model eligibility, selection and upgrades](0001-model-eligibility.md)
 - [0002 · Platforms and browser extension](0002-platforms-and-browser-extension.md)
