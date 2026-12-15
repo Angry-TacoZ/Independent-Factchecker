@@ -4,7 +4,7 @@ Phase 1 · Updated December 15, 2026
 
 ## First question for the next discussion
 
-**How often should the public funding register be updated?**
+**How should the public register show refunded or reversed contributions?**
 
 ## Direction already agreed
 
@@ -13,6 +13,7 @@ Phase 1 · Updated December 15, 2026
 - Allow [organizational purchases](0003-funding-and-allowances.md#organizational-purchases) for members, the shared public pool or both.
 - Combine daily per-user limits with a [dynamic public budget](0003-funding-and-allowances.md#public-credit-distribution).
 - Publish [public pool contributions](0003-funding-and-allowances.md#funding-transparency) by organization, amount and date. Show rolling 12-month and lifetime shares together. Keep ordinary purchases private.
+- [Update the register](0003-funding-and-allowances.md#register-updates) immediately on payment confirmation. Automatically recalculate affected shares and tiers after refunds, reversals and rolling-window changes.
 - [Disclose the funding relationship in the answer](0003-funding-and-allowances.md#disclosure-in-the-answer) for current and former contributors indefinitely. Identify their status regardless of the outcome.
 - Accept uncapped public contributions, [flag concentration at 10%, 25% and 50%](0003-funding-and-allowances.md#funding-concentration-and-reserves) and maintain independent reserves against the loss of any one contributor. Every funding disclosure must state that contributors have no editorial control.
 - If usage is metered, follow the [approved allowance policy](0003-funding-and-allowances.md#allowance-policy). Completed inconclusive research counts. Technical failures and corrections are free.

@@ -42,7 +42,11 @@ Every funding disclosure, including register entries and shortened replies, must
 
 Include both shares in the answer. For example, “This former contributor provided 0% of public pool funding over the past 12 months and 20% since the pool began, making it a significant lifetime contributor. It had no editorial control then and has none today.”
 
-The update frequency and handling of refunds remain open.
+### Register updates
+
+Publish public pool contributions immediately upon payment confirmation. Exclude pending payments. Automatically recalculate all affected contributors' shares and disclosure tiers when a payment, refund or reversal is confirmed. A change to the pool total can change another contributor's share even if their own contribution stays the same.
+
+When a contribution leaves the rolling 12-month window, automatically recalculate rolling shares and tiers even if no new payment arrives. Aging alone leaves lifetime totals and historical disclosures intact. How to display refunds and reversals in the public history remains open.
 
 ## Funding concentration and reserves
 
