@@ -1,6 +1,6 @@
 # 0003 · Funding and research allowances
 
-**Financial objective, funding independence, organizational purchases, public credit distribution and conditional allowance policy accepted by James · December 15, 2026.**
+**Financial objective, funding independence, organizational purchases, public credit distribution, funding transparency and conditional allowance policy accepted by James · December 15, 2026.**
 
 ## Financial objective
 
@@ -20,7 +20,15 @@ Organizations may buy credits for their own members, contribute credits to a sha
 
 Apply a daily limit per user and adjust the shared public budget as available credits and demand change. A request can use public credits only within both limits. These limits govern access to the pool and have no bearing on analytical conclusions.
 
-The amounts, reset timing, budget adjustment method, safeguards against multiple accounts, funding disclosures and unit of research capacity remain open.
+The amounts, reset timing, budget adjustment method, safeguards against multiple accounts and unit of research capacity remain open.
+
+## Funding transparency
+
+Publish each contributing organization's name, the amount and date of each public pool contribution, and the organization's percentage of total public pool funding. Show the reporting period and total pool funding so readers can verify the percentage by summing the organization's contributions and dividing by the total for the same period.
+
+Ordinary customer purchases remain private. For a split purchase, disclose only the portion directed to the public pool. For example, if an organization spends $800 on member credits and contributes $200 to a pool funded with $1,000 in total that period, the public record shows the organization, contribution date, $200 and 20%. The member purchase stays private.
+
+The reporting period, update frequency and handling of refunds remain open.
 
 ## Allowance policy
 
