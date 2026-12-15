@@ -1,8 +1,14 @@
 # Grant readiness
 
-**December 15, 2026 · Planning only.** The repository contains a governance framework and research specifications. There is no prototype, measured baseline, verified applicant eligibility, committed partner or submitted application. This document describes evidence to prepare if a suitable opportunity is identified.
+**December 15, 2026 · Mozilla Letter of Intent submitted.** The project has a governance framework and research specifications. No prototype, measured baseline, committed partner or funding award exists.
 
-## Proposed project summary
+## Public benefit
+
+A correction posted in a public discussion can reach people who never ask a question. Readers should be able to follow a citation to the relevant passage, see where interpretation begins and challenge the answer, including when it favors the person who requested the check. [Public findings and corrections](TRANSPARENCY.md#from-reply-to-evidence) would remain free.
+
+Educators could use fictional cases to teach source verification. Newsrooms and independent developers could reuse the [evaluation methods](EVALUATION.md) and [publishable examples](BENCHMARK.md#sharing-evaluation-data) without subscribing to the hosted service.
+
+## Research objective
 
 A reader can follow a genuine citation and still be misled when a summary omits uncertainty or counts several articles as independent investigations. The proposed work asks whether checking each claim against its source in context and tracing shared origins can reduce those errors without suppressing reasonable interpretation. A second objective is to let readers inspect and challenge the result. The first comparison could use fixed evidence without any social network access.
 
@@ -31,15 +37,22 @@ The following checks concern published program information on December 15, 2026.
 
 ### Mozilla Fellowship
 
-The [2027 Fellowship](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/) is a separate opportunity from the incubator above. The independent track is for individual applicants. The letter of intent deadline is December 17, 2026 at 11:59 p.m. Pacific. Eligibility and selection remain unconfirmed.
+Mozilla acknowledged receipt of the Letter of Intent for the [2027–28 Fellowship](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/) on December 15, 2026. A full application requires an invitation. No invitation, endorsement or funding is implied.
 
 James accepts the [open licensing requirement](https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf) if selected. Agree specific licenses with Mozilla for code and non-confidential materials created during the fellowship. The [fellowship outputs](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/) must be independently usable without purchasing the hosted service. No license has been applied to the repository.
 
-**Draft public benefit statement for review**
+### Proposed fellowship schedule
 
-I want people to be able to challenge an AI fact-checker as easily as they can challenge the original claim. If five articles repeat one allegation, readers should be able to see that they share a source and judge what the evidence actually establishes.
+This schedule assumes a prototype and reviewed reference cases are available at the start. Reassess readiness against the [roadmap](ROADMAP.md) first. If either is missing, finish that work before comparing models and defer the public pilot as needed.
 
-I plan to publish the code, evaluation methods and examples so educators can teach source verification, newsrooms can examine their own work and independent developers can test other systems. People who never use my service could still benefit when someone corrects a misleading claim in a discussion they follow. The open tools would be usable without a subscription. Revenue from the hosted service would cover API costs and compensate me for the time I spend overseeing it.
+| Quarter | Proposed work and evidence |
+| --- | --- |
+| 1 | Compare models on the same cases. Report citation errors, political role reversals, constitutional failures, manipulation attempts and inference costs. |
+| 2 | If access, security and reliability checks pass, pilot one channel with consenting participants, including those without strong political affiliations. Compare independent accuracy assessments with [reader feedback](EVALUATION.md#reader-feedback). |
+| 3 | Check reviewer agreements and disagreements against source evidence. Publish preliminary findings and assess whether another channel is feasible. Document changes and retest affected cases. |
+| 4 | Release open code, research findings and reusable evaluation materials after privacy review. Publish a cost model and a plan for sustaining access without granting funders editorial control. |
+
+For the third-quarter comparison, record each review before revealing the others. Verify each claim against the original passages in context, trace shared sources and compare findings with [independent reference judgments](BENCHMARK.md#what-reviewers-receive). Reviewer consensus can never replace source verification. Report individual errors separately from mistakes reviewers make together. Assess correlated errors across cases without assuming a shared cause from one example. Where evidence permits multiple interpretations or cannot resolve a dispute, record it as unresolved without assigning an error by vote.
 
 ### Applicant and partner checks
 
@@ -55,6 +68,6 @@ A newsroom could help select realistic, publishable examples. A research group c
 
 For a fixed period, total retrieval, platform, model, verification, retry, delivery and allocated operating costs once. Include unsuccessful attempts. Divide by unique accepted requests for cost per request and by delivered completed investigations for cost per completed result. Report both counts, the treatment of partial responses, latency distribution and zero denominators. Keep measured expenses separate from [posting cost scenarios](docs/decisions/0003-funding-and-allowances.md#cost-evidence). Add staff hours, rates and indirect expenses for a proposal budget without double counting.
 
-## Before submitting
+## Before any further submission
 
 Select a specific solicitation. Record its official terms, closing time and timezone, registration lead times, eligible applicant, allowed expenses, match requirements, data and publication obligations, reviewer criteria and evidence gaps. Obtain approval for the scope, budget, external representations and submission. If eligibility or independence remains unresolved, do not represent the project as ready to apply.
