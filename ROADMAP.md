@@ -14,4 +14,6 @@ Only Phase 1 is authorized. Later phases and exit criteria are proposals. Each p
 
 ## Current stop point
 
+The [grant readiness plan](GRANT_READINESS.md) identifies potential evidence from future phases. The benchmark specification and reader record design are planning documents. No benchmark run, public prototype or funding application has been completed.
+
 Stop after the foundation. Resume with the [open product questions](docs/decisions/README.md). No later phase, public posting, paid service or deployment is authorized by this roadmap.

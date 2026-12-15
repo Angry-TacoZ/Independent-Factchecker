@@ -24,6 +24,10 @@ Every accepted request should get a response. If verification breaks, a determin
 | [Constitution](CONSTITUTION.md) | Binding principles, corrections and protected amendments |
 | [Architecture](ARCHITECTURE.md) | Proposed responsibilities, evidence flow and failure handling |
 | [Evaluation](EVALUATION.md) | How to test accuracy, nuance, consistency and resistance to pressure |
+| [Research questions](RESEARCH.md) | Proposed comparisons and what could undermine the results |
+| [Benchmark specification](BENCHMARK.md) | Proposed case mix and checks for all seven constitutional sections |
+| [Reader transparency](TRANSPARENCY.md) | How a reader could inspect evidence and challenge a finding |
+| [Grant readiness](GRANT_READINESS.md) | Candidate deliverables, funding leads and evidence still needed |
 | [Security](SECURITY.md) | Threats, trust boundaries and safeguards |
 | [Roadmap](ROADMAP.md) | Proposed phases, evidence for completion and current stop point |
 | [Decision register and handoff](docs/decisions/README.md) | Agreed direction, risks and the next question |

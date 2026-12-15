@@ -42,6 +42,8 @@ Changes to a premise, quotation or source invalidate dependent judgments. Rechec
 
 ## What the citation check must catch
 
+The proposed [reader evidence record](TRANSPARENCY.md) connects each published finding to its verified passages, public explanation and correction history. Generate it from the same approved evidence as the reply. Keep restricted audit data separate.
+
 Consider a fictional audit that says “We could not establish whether funds were diverted.” A verified link to that audit supports a report of uncertainty. It cannot support “the audit cleared the officials” or “the audit proved diversion.” Either conclusion and downstream claims relying on it must be withheld or revised.
 
 Programmatic checks can reject unknown source identifiers, broken destinations and mismatched quotes. Establishing whether a passage supports a conclusion in context requires substantive review. A working link alone cannot pass both checks.

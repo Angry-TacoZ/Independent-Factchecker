@@ -2,6 +2,8 @@
 
 **Proposed methodology only.** No evaluation system, baseline runs or performance claims exist. The examples below describe expected behavior for future tests.
 
+The [benchmark specification](BENCHMARK.md) maps constitutional principles to proposed measures. The [research questions](RESEARCH.md) identify comparisons and tradeoffs to investigate.
+
 The service-level cases below are potential inputs to [model eligibility and upgrade decisions](docs/decisions/0001-model-eligibility.md). The exact model tests, passing thresholds and reasons to switch remain undecided.
 
 ## Establish a reference before comparing candidates

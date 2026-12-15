@@ -8,6 +8,8 @@ Cover the cost of operating the service sustainably first. Leave future commerci
 
 ## Funding independence
 
+[Research grants](../../GRANT_READINESS.md) are subject to the same independence principles. Funders may support defined research deliverables but cannot direct conclusions, veto publication, suppress negative results or influence corrections. How grants are reported separately from public pool purchases remains open.
+
 Individuals and organizations, including political parties and campaigns, may purchase research capacity on the same terms regardless of affiliation. Payment buys credits only. A purchaser can submit a question under the ordinary rules but gains no authority over source selection, analytical standards, conclusions, publication or corrections. The service may investigate a purchaser's own claims under the same standards.
 
 For example, a group can spend its credits asking whether a rival's claim is accurate. It cannot require a particular verdict or veto an unfavorable finding. A high volume of requests from one group can skew which claims get checked. Counts from those requests alone cannot establish how often different groups spread misinformation.

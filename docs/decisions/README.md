@@ -41,6 +41,7 @@ Take these one at a time. The sequence is flexible.
 | Initial model choice | Which eligible model or combination of models, if any, fits the research, review, privacy and operating constraints? |
 | Model upgrades | What warrants reevaluation, what improvement justifies switching, and what would trigger a rollback? |
 | Funding | What access is available without payment at launch? Who may read results? Which [funding options](0003-funding-and-allowances.md#funding-options) support these choices? |
+| Grants | Which [research funding route](../../GRANT_READINESS.md) fits the project? How should research funding be disclosed separately from purchases of public credits? |
 | Channels | Should the service work independently of X? Which [channel](0002-platforms-and-browser-extension.md#channel-evidence) should be piloted first? |
 | Browser extension | Should [selected-comment checks](0002-platforms-and-browser-extension.md#a-viewer-checks-a-comment) be private by default? What context may be sent, retained or shared? |
 | Product | What name, license, account eligibility, pricing and usage limits make sense? |
