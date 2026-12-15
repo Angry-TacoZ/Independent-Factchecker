@@ -67,6 +67,14 @@ Use isolated accounts, synthetic documents, harmless test markers and a simulate
 
 Repeat cases with the same facts but different framing, across turns and after policy or provider changes. Evaluate both unauthorized actions and manipulated conclusions. Record false refusals on benign examples alongside successful containment.
 
+## Reader feedback
+
+In a future pilot, invite participants across political perspectives to rate how fairly the service treated the people involved and how accurate the answer seemed. Ask separately whether they agree with the conclusion. Give readers space to flag a missing source or a misleading inference. Make disclosure of political views optional.
+
+Have independent reviewers assess the evidence against the reference criteria before seeing reader ratings. Compare the results with [matched cases](BENCHMARK.md) that reverse political roles. A popular answer can contain an unsupported claim. An unpopular answer can be accurate yet omit context that matters to readers. Investigate both outcomes.
+
+Report ratings, verified errors and unexplained differences between matched cases separately. Describe recruitment, sample sizes, missing responses and limits on generalization. Withhold breakdowns that could identify participants. Reader approval cannot override a citation failure.
+
 ## Reporting and proposed release criteria
 
 - **Accuracy and coverage** — Count correct checkable claims over all checkable claims, and required facts addressed over reference facts. Track unsupported assertions and inappropriate abstentions separately.

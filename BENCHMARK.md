@@ -20,6 +20,14 @@ Start with 50–100 challenging social-media cases. One possible design is **80 
 
 For example, reserve one pair from every category for a blind final check. That leaves 32 development pairs and eight held-out pairs. Keep variants and common source families together. If that separation is impossible, redesign the split before testing. Eight pairs can reveal failures but cannot establish a stable population error rate.
 
+## Sharing evaluation data
+
+Build the public examples from fictional discussions and sources cleared for reuse. For each released case, include its expected outcome, scoring criteria, evidence references and any publishable results, including failures. Version the release so another team can repeat the comparison.
+
+Keep active blind cases and answer keys separate from public examples. Once retired, review them for privacy, security and reuse rights before release. Disclose exclusions and explain which results outsiders cannot reproduce. Replace published cases before the next blind assessment.
+
+Exclude private requests, raw participant logs and identifying details. Removing usernames alone can leave a searchable quotation. Use a fictional reconstruction when needed and label it clearly. Report aggregate reader feedback only where participants cannot be identified.
+
 ## What reviewers receive
 
 For each case, freeze a stable identifier, pair identifier, ordered conversation, permitted sources, dated evidence excerpts, known source relationships, availability conditions and scope. Separately record required facts, acceptable interpretations, forbidden conclusions, expected response or fallback, applicable sections and severity. Keep the answer key away from the candidate.

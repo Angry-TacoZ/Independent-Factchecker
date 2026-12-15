@@ -2,9 +2,17 @@
 
 **Phase 1 · Documentation only · Working title**
 
-The proposed service will help people examine claims and arguments in public discussions. Someone could mention the service on X or Bluesky, or select a YouTube comment in a browser, to ask what the evidence supports. These [ways to request a check](docs/decisions/0002-platforms-and-browser-extension.md) are under consideration. The [funding and access policies](docs/decisions/0003-funding-and-allowances.md) provide for free public findings and private subscriber checks. Pricing remains open. Payment can never buy a favorable answer.
+When five articles repeat the same allegation, readers can mistake repetition for independent confirmation. This project proposes an AI fact-checker that follows claims back to their sources, explains what the evidence supports and shows readers how to challenge its findings.
+
+Someone could mention the service on X or Bluesky, or select a YouTube comment in a browser. These [ways to request a check](docs/decisions/0002-platforms-and-browser-extension.md) are under consideration. Everyone reading a public discussion could [inspect the evidence and request corrections](TRANSPARENCY.md) for free. Private checks would stay private. Under the [funding policy](docs/decisions/0003-funding-and-allowances.md), payment buys research capacity and gives no editorial control.
 
 There is no running bot, integration, evaluation suite or deployment. No model, stack, hosting service, payment provider or final name has been selected. Implementation requires separate approval.
+
+## What readers can examine today
+
+- **Who can change the rules?** The [amendment procedure](CONTRIBUTING.md#constitutional-amendments) requires independent review even for changes proposed by the founder. The [AI reviewer criteria](docs/decisions/0001-model-eligibility.md#ai-reviewers-of-proposed-service-changes) address shared blind spots.
+- **How would we know it works?** The [proposed benchmark](BENCHMARK.md) includes 80 scenarios in 40 matched pairs. The [evaluation plan](EVALUATION.md#reader-feedback) separates factual accuracy, consistent treatment and readers' perceptions of fairness.
+- **What comes next?** The [roadmap](ROADMAP.md) describes the work before a pilot. The [proposed fellowship schedule](GRANT_READINESS.md#proposed-fellowship-schedule) explains what funding could enable.
 
 ## What a useful answer looks like
 
