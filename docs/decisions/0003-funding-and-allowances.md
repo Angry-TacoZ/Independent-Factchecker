@@ -1,6 +1,6 @@
 # 0003 · Funding and research allowances
 
-**Financial objective, funding independence, organizational purchases, public credit distribution, funding transparency and conditional allowance policy accepted by James · December 15, 2026.**
+**Financial objective, funding independence, organizational purchases, public credit distribution, funding transparency, concentration safeguards and conditional allowance policy accepted by James · December 15, 2026.**
 
 ## Financial objective
 
@@ -37,6 +37,14 @@ The disclosure obligation never expires. Distinguish current and former contribu
 For example, “This organization is a former contributor. It provided 20% of public pool funding in November 2026. It has no editorial authority over these findings.”
 
 The reporting period, update frequency and handling of refunds remain open.
+
+## Funding concentration and reserves
+
+Accept public pool contributions without a per-organization cap. Prominently flag any organization whose share of total public pool funding exceeds a threshold set in advance. Continue disclosing all contributions below that threshold.
+
+Maintain independent operating reserves sufficient to keep the service running if any single contributor withdraws. Assess that risk against actual operating costs and remaining income. An organization supplying 80% of the public pool might account for a much smaller share of total revenue. Treat the public funding share and the operating shortfall as separate measures.
+
+The warning threshold, reserve target and coverage period remain open. No reserve balance has been verified.
 
 ## Allowance policy
 

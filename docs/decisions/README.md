@@ -4,7 +4,7 @@ Phase 1 · Updated December 15, 2026
 
 ## First question for the next discussion
 
-**Should one organization be allowed to fund any share of the public credit pool?**
+**Above what percentage of public pool funding should a single contributor trigger a prominent concentration warning?**
 
 ## Direction already agreed
 
@@ -14,6 +14,7 @@ Phase 1 · Updated December 15, 2026
 - Combine daily per-user limits with a [dynamic public budget](0003-funding-and-allowances.md#public-credit-distribution).
 - Publish [public pool contributions](0003-funding-and-allowances.md#funding-transparency) by organization, amount, date and percentage of total pool funding. Keep ordinary purchases private.
 - [Disclose the funding relationship in the answer](0003-funding-and-allowances.md#disclosure-in-the-answer) for current and former contributors indefinitely. Identify their status regardless of the outcome.
+- Accept uncapped public contributions, [flag concentrated funding and maintain independent reserves](0003-funding-and-allowances.md#funding-concentration-and-reserves) against the loss of any one contributor.
 - If usage is metered, follow the [approved allowance policy](0003-funding-and-allowances.md#allowance-policy). Completed inconclusive research counts. Technical failures and corrections are free.
 - Protect the constitution with explicit justification, documented consequences, independent review and permanent amendment history.
 - Analyze explicit and implicit meaning. Distinguish reasonable interpretations, observed effects and established intent. Scrutinize the requester and operator equally.
@@ -56,7 +57,7 @@ Take these one at a time. The sequence is flexible.
 
 ## Architecture decision records
 
-Record 0003 contains the agreed financial objective, funding independence, organizational purchases, public credit distribution, funding transparency and conditional allowance policy. Other proposals remain open. No technical decision has been accepted.
+Record 0003 contains the agreed financial objective, funding independence, organizational purchases, public credit distribution, funding transparency, concentration safeguards and conditional allowance policy. Other proposals remain open. No technical decision has been accepted.
 
 - [0001 · Model eligibility, selection and upgrades](0001-model-eligibility.md)
 - [0002 · Platforms and browser extension](0002-platforms-and-browser-extension.md)
