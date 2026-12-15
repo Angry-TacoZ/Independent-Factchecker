@@ -1,8 +1,10 @@
 # 0003 · Funding and research allowances
 
-**Allowance policy accepted by James · December 15, 2026. Funding options remain proposals.**
+**Financial objective and allowance policy accepted by James · December 15, 2026. Funding options remain proposals.**
 
-The financial target, revenue model, prices and payment provider remain open. The [constitution](../../CONSTITUTION.md) protects independence regardless of who pays.
+## Financial objective
+
+Cover the cost of operating the service sustainably first. Leave future commercial growth open without setting a revenue target or a ceiling. The revenue model, prices and payment provider remain undecided. The [constitution](../../CONSTITUTION.md) protects independence regardless of who pays.
 
 ## Allowance policy
 
