@@ -8,6 +8,7 @@ Phase 1 · Updated December 15, 2026
 
 ## Direction already agreed
 
+- Require [two AI reviewers of proposed service changes](0001-model-eligibility.md#ai-reviewers-of-proposed-service-changes) from different geopolitical regions. Each must independently demonstrate constitutional compliance, even if qualification delays implementation.
 - Prioritize public benefit. [Revenue](0003-funding-and-allowances.md#financial-objective) should cover API costs and the operator's oversight time.
 - If selected for the [Mozilla Fellowship](../../GRANT_READINESS.md#mozilla-fellowship), release fellowship-created code and non-confidential materials under open licenses agreed with Mozilla. Specific licenses remain open.
 - Follow the agreed [financial reporting](0003-funding-and-allowances.md#financial-reporting), [commercial independence](0003-funding-and-allowances.md#commercial-independence) and [customer access](0003-funding-and-allowances.md#customer-access-and-pricing) policies in items 13–42.
@@ -61,7 +62,7 @@ Take these one at a time. The sequence is flexible.
 
 ## Architecture decision records
 
-Record 0003 contains the agreed funding and customer policies, exploratory directions and deferred decisions. No technical decision has been accepted.
+Record 0001 includes the agreed eligibility requirement for AI reviewers of service changes. Record 0003 contains the agreed funding and customer policies, exploratory directions and deferred decisions. Model and technology choices remain open.
 
 - [0001 · Model eligibility, selection and upgrades](0001-model-eligibility.md)
 - [0002 · Platforms and browser extension](0002-platforms-and-browser-extension.md)

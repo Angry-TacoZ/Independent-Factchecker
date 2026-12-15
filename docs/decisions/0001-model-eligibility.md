@@ -1,6 +1,16 @@
 # 0001 · Model eligibility, selection and upgrades
 
-**Proposed for discussion · December 14, 2026 · No decision made**
+**Updated December 15, 2026 · Change-review eligibility agreed · Other decisions proposed**
+
+## AI reviewers of proposed service changes
+
+The project owner requires two models from different geopolitical regions. Each must independently demonstrate compliance with the same [constitution](../../CONSTITUTION.md). Any qualifying regions may participate. If no pair qualifies, delay implementation of the review process. Geographic diversity may reduce shared blind spots, but both models can still make the same mistake. Agreement alone cannot justify a change.
+
+This requirement applies to the proposed AI review of service changes. The [independent amendment review](../../CONTRIBUTING.md#constitutional-amendments) remains in force. Eligibility for public fact-checking is a separate decision.
+
+Still open are how to establish origin for multinational teams and shared model lineages, what training records and checkpoints to require, how to measure shared errors and how to resolve disagreements.
+
+## Model selection questions
 
 No candidate, provider, role assignment, benchmark, threshold or upgrade rule has been selected. The following questions separate three decisions that could otherwise be conflated.
 
@@ -41,4 +51,4 @@ Before a future switch, consider a blinded comparison against the exact incumben
 
 ## Decision record
 
-Owner, reviewers, agreed criteria, results, rationale and review date remain open. No model calls or comparisons have been run. Record each eventual decision separately so replacing a model does not silently change the standard it must meet.
+The change-review requirement above remains untested. No model calls or comparisons have been run. Record each eventual selection separately so replacing a model does not silently change the standard it must meet.
