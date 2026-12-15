@@ -1,10 +1,18 @@
 # 0003 · Funding and research allowances
 
-**Financial objective and allowance policy accepted by James · December 15, 2026. Funding options remain proposals.**
+**Financial objective, funding independence and conditional allowance policy accepted by James · December 15, 2026.**
 
 ## Financial objective
 
 Cover the cost of operating the service sustainably first. Leave future commercial growth open without setting a revenue target or a ceiling. The revenue model, prices and payment provider remain undecided. The [constitution](../../CONSTITUTION.md) protects independence regardless of who pays.
+
+## Funding independence
+
+Individuals and organizations, including political parties and campaigns, may purchase research capacity on the same terms regardless of affiliation. Payment buys credits only. A purchaser can submit a question under the ordinary rules but gains no authority over source selection, analytical standards, conclusions, publication or corrections. The service may investigate a purchaser's own claims under the same standards.
+
+For example, a group can spend its credits asking whether a rival's claim is accurate. It cannot require a particular verdict or veto an unfavorable finding. A high volume of requests from one group can skew which claims get checked. Counts from those requests alone cannot establish how often different groups spread misinformation.
+
+Whether organizations can distribute credits to members, contribute to a public pool or do both remains open, as do disclosure rules and the unit of research capacity.
 
 ## Allowance policy
 
