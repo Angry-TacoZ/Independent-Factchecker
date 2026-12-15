@@ -8,7 +8,8 @@ Phase 1 · Updated December 15, 2026
 
 ## Direction already agreed
 
-- Prioritize [financial sustainability](0003-funding-and-allowances.md#financial-objective) and leave future commercial growth open.
+- Prioritize public benefit. [Revenue](0003-funding-and-allowances.md#financial-objective) should cover API costs and the operator's oversight time.
+- If selected for the [Mozilla Fellowship](../../GRANT_READINESS.md#mozilla-fellowship), release fellowship-created code and non-confidential materials under open licenses agreed with Mozilla. Specific licenses remain open.
 - Follow the agreed [financial reporting](0003-funding-and-allowances.md#financial-reporting), [commercial independence](0003-funding-and-allowances.md#commercial-independence) and [customer access](0003-funding-and-allowances.md#customer-access-and-pricing) policies in items 13–42.
 - Apply [funding independence](0003-funding-and-allowances.md#funding-independence) to all purchasers. Political affiliation does not affect eligibility. Payment buys research capacity only.
 - Allow [organizational purchases](0003-funding-and-allowances.md#organizational-purchases) for members, the shared public pool or both.

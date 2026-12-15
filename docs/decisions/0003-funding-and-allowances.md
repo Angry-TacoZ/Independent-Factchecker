@@ -4,7 +4,7 @@
 
 ## Financial objective
 
-Cover the cost of operating the service sustainably first. Leave future commercial growth open without setting a revenue target or a ceiling. The revenue model, prices and payment provider remain undecided. The [constitution](../../CONSTITUTION.md) protects independence regardless of who pays.
+The primary purpose is public benefit. Revenue is intended to cover API costs and compensate the operator for time spent overseeing the service. Commercial growth is not a goal in itself. The revenue model, prices and payment provider remain undecided. The [constitution](../../CONSTITUTION.md) protects independence regardless of who pays.
 
 ## Funding independence
 

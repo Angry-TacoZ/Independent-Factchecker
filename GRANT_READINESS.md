@@ -29,6 +29,18 @@ The following checks concern published program information on December 15, 2026.
 | Civic and media funding | [Mozilla's Human-Scale AI call](https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/) listed November 20, 2026, already past. Monitor future calls. [Knight's local news work](https://knightfoundation.org/articles/feature/localnews/) is a lead for a genuine newsroom use case. No matching open award has been established. |
 | Service credits | Compare [AWS Activate](https://aws.amazon.com/startups/credits/), [Google Cloud](https://cloud.google.com/startup/benefits) and [Microsoft for Startups](https://learn.microsoft.com/en-us/azure/signups/overview). Verify stage, company status, referrals, eligible services, expiry, previous credits and uncovered costs. Record credits separately from cash and model costs after expiry. Keep provider selection open. |
 
+### Mozilla Fellowship
+
+The [2027 Fellowship](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/) is a separate opportunity from the incubator above. The independent track is for individual applicants. The letter of intent deadline is December 17, 2026 at 11:59 p.m. Pacific. Eligibility and selection remain unconfirmed.
+
+James accepts the [open licensing requirement](https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf) if selected. Agree specific licenses with Mozilla for code and non-confidential materials created during the fellowship. The [fellowship outputs](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/) must be independently usable without purchasing the hosted service. No license has been applied to the repository.
+
+**Draft public benefit statement for review**
+
+I want people to be able to challenge an AI fact-checker as easily as they can challenge the original claim. If five articles repeat one allegation, readers should be able to see that they share a source and judge what the evidence actually establishes.
+
+I plan to publish the code, evaluation methods and examples so educators can teach source verification, newsrooms can examine their own work and independent developers can test other systems. People who never use my service could still benefit when someone corrects a misleading claim in a discussion they follow. The open tools would be usable without a subscription. Revenue from the hosted service would cover API costs and compensate me for the time I spend overseeing it.
+
 ### Applicant and partner checks
 
 Compare an eligible business applicant, an eligible newsroom or research partner, and a qualifying fiscal sponsor against a specific call. Verify who controls funds, owns work, handles data, publishes results and bears reporting obligations. Do not choose a legal structure solely from this shortlist. [Open Collective Foundation announced dissolution effective December 31, 2024](https://opencollective.com/foundation/updates/announcement-we-are-dissolving-open-collective-foundation-at-the-end-of-this-year). [HCB limits new groups to teen-led organizations](https://help.hcb.hackclub.com/en/articles/15409923-who-can-apply-for-fiscal-sponsorship). Neither is a general sponsorship route for this project.
@@ -39,7 +51,7 @@ A newsroom could help select realistic, publishable examples. A research group c
 
 - **Access and rate limits.** Compare [channel requirements](docs/decisions/0002-platforms-and-browser-extension.md#channel-evidence). For a future pilot, bound retries, honor provider limits, account for duplicate events and preserve accurate delivery status. Use an offline demonstration if access is unavailable and label it accordingly.
 - **Bias and evidence quality.** Show source inclusion and exclusion reasons, conflicting passages, political reversals and failed verification examples. A trusted publisher can still make an unsupported claim. Measure both false acceptance and unnecessary rejection.
-- **Public access and sustainability.** Compare [funding options](docs/decisions/0003-funding-and-allowances.md#funding-options) against who benefits, who pays and how access survives grant expiry. Test whether equal inputs receive equal scrutiny across funding arrangements. Free universal access, licensing and partner distribution remain undecided.
+- **Public access and sustainability.** Compare [funding options](docs/decisions/0003-funding-and-allowances.md#funding-options) against who benefits, who pays and how access survives grant expiry. Test whether equal inputs receive equal scrutiny across funding arrangements. Unlimited free hosted access, specific licenses and partner distribution remain undecided.
 
 For a fixed period, total retrieval, platform, model, verification, retry, delivery and allocated operating costs once. Include unsuccessful attempts. Divide by unique accepted requests for cost per request and by delivered completed investigations for cost per completed result. Report both counts, the treatment of partial responses, latency distribution and zero denominators. Keep measured expenses separate from [posting cost scenarios](docs/decisions/0003-funding-and-allowances.md#cost-evidence). Add staff hours, rates and indirect expenses for a proposal budget without double counting.
 
