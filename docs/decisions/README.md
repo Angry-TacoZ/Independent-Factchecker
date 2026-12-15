@@ -4,12 +4,13 @@ Phase 1 · Updated December 15, 2026
 
 ## First question for the next discussion
 
-**Should organizations be able to buy research credits for their members, a shared public pool or both?**
+**How should the service distribute limited public credits among users?**
 
 ## Direction already agreed
 
 - Prioritize [financial sustainability](0003-funding-and-allowances.md#financial-objective) and leave future commercial growth open.
 - Apply [funding independence](0003-funding-and-allowances.md#funding-independence) to all purchasers. Political affiliation does not affect eligibility. Payment buys research capacity only.
+- Allow [organizational purchases](0003-funding-and-allowances.md#organizational-purchases) for members, the shared public pool or both.
 - If usage is metered, follow the [approved allowance policy](0003-funding-and-allowances.md#allowance-policy). Completed inconclusive research counts. Technical failures and corrections are free.
 - Protect the constitution with explicit justification, documented consequences, independent review and permanent amendment history.
 - Analyze explicit and implicit meaning. Distinguish reasonable interpretations, observed effects and established intent. Scrutinize the requester and operator equally.
@@ -52,7 +53,7 @@ Take these one at a time. The sequence is flexible.
 
 ## Architecture decision records
 
-Record 0003 contains the agreed financial objective, funding independence and conditional allowance policy. Other proposals remain open. No technical decision has been accepted.
+Record 0003 contains the agreed financial objective, funding independence, organizational purchases and conditional allowance policy. Other proposals remain open. No technical decision has been accepted.
 
 - [0001 · Model eligibility, selection and upgrades](0001-model-eligibility.md)
 - [0002 · Platforms and browser extension](0002-platforms-and-browser-extension.md)

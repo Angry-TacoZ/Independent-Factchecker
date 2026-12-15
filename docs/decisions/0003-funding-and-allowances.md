@@ -1,6 +1,6 @@
 # 0003 · Funding and research allowances
 
-**Financial objective, funding independence and conditional allowance policy accepted by James · December 15, 2026.**
+**Financial objective, funding independence, organizational purchases and conditional allowance policy accepted by James · December 15, 2026.**
 
 ## Financial objective
 
@@ -12,7 +12,11 @@ Individuals and organizations, including political parties and campaigns, may pu
 
 For example, a group can spend its credits asking whether a rival's claim is accurate. It cannot require a particular verdict or veto an unfavorable finding. A high volume of requests from one group can skew which claims get checked. Counts from those requests alone cannot establish how often different groups spread misinformation.
 
-Whether organizations can distribute credits to members, contribute to a public pool or do both remains open, as do disclosure rules and the unit of research capacity.
+## Organizational purchases
+
+Organizations may buy credits for their own members, contribute credits to a shared pool available to everyone, or split their purchase between both. The organization chooses the allocation. The same standards of evidence and independence apply in either case.
+
+Public pool distribution, funding disclosures and the unit of research capacity remain open.
 
 ## Allowance policy
 
